@@ -54,3 +54,7 @@ Open the `Access control (IAM)` of the target resource group and assign the role
 ![RBAC setting](https://user-images.githubusercontent.com/1356444/168016032-cedf8872-9fcd-418f-a704-7d6f1255a712.png)
 
 Assign the `DNS Zone Contributor` role to the deployed Acmebot if Azure DNS resides in a separate resource group.
+
+## 5. Access to function app
+
+Access `https://YOUR-FUNCTIONS.azurewebsites.net/` with a browser, you will see a issue certificate page.
