@@ -57,4 +57,8 @@ Assign the `DNS Zone Contributor` role to the deployed Acmebot if Azure DNS resi
 
 ## 5. Access to function app
 
-Access `https://YOUR-FUNCTIONS.azurewebsites.net/` with a browser, you will see a issue certificate page.
+Access `https://YOUR-FUNCTIONS.azurewebsites.net/add-certificate` with a browser and authenticate with Azure Active Directory and the Web UI will be displayed. Select the target Container Apps Environment and DNS zone from that screen and run it, and after a few tens of seconds, the certificate will be issued.
+
+![Add certificate](https://user-images.githubusercontent.com/1356444/164984750-58a73640-7455-4b9f-bc17-c3bdcb5efcf8.png)
+
+If the `Access control (IAM)` setting is not correct, nothing will be shown in the drop-down list.
