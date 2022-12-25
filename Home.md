@@ -14,6 +14,7 @@ You will need the following:
 ## Usage
 
 - [Frequently Asked Questions](https://github.com/shibayan/containerapps-acmebot/wiki/Frequently-Asked-Questions)
+- [REST API](https://github.com/shibayan/containerapps-acmebot/wiki/REST-API)
 
 ## Community
 
