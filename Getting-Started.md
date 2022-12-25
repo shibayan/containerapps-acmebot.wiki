@@ -1,5 +1,5 @@
 
-### 1. Deploy Acmebot
+## 1. Deploy Acmebot
 
 ### Use Azure Portal (ARM Template)
 
@@ -15,7 +15,7 @@ Learn more at https://registry.terraform.io/modules/shibayan/containerapps-acmeb
 
 - Private Registry `cracmebotprod.azurecr.io/bicep/modules/containerapps-acmebot`
 
-### 2. Add application settings
+## 2. Add application settings
 
 Update the following configuration settings of the Function App:
 
@@ -29,7 +29,7 @@ There are also additional settings that will be automatically created by Contain
 - `Acmebot:Contacts`
   - The email address (required) used in ACME account registration
 
-### 3. Enable App Service Authentication
+## 3. Enable App Service Authentication
 
 You must enable Authentication on the Function App that is deployed as part of this application.
 
@@ -47,7 +47,7 @@ https://docs.microsoft.com/en-us/azure/app-service/configure-authentication-prov
 
 Finally, you can save your previous settings to enable App Service authentication.
 
-### 4. Add access control (IAM) to the target resource group
+## 4. Add access control (IAM) to the target resource group
 
 Open the `Access control (IAM)` of the target resource group and assign the roles `Contributor` to the deployed Container Apps and Azure DNS zones.
 
