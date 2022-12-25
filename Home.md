@@ -11,6 +11,10 @@ You will need the following:
 
 - [Getting Started](https://github.com/shibayan/containerapps-acmebot/wiki/Getting-Started)
 
+## Configuration
+
+- [External Account Binding](https://github.com/shibayan/keyvault-acmebot/wiki/External-Account-Binding)
+
 ## Usage
 
 - [Frequently Asked Questions](https://github.com/shibayan/containerapps-acmebot/wiki/Frequently-Asked-Questions)
