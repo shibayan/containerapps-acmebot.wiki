@@ -13,7 +13,7 @@ You will need the following:
 
 ## Configuration
 
-- [External Account Binding](https://github.com/shibayan/keyvault-acmebot/wiki/External-Account-Binding)
+- [External Account Binding](https://github.com/shibayan/containerapps-acmebot/wiki/External-Account-Binding)
 
 ## Usage
 
